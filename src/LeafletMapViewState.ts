@@ -40,6 +40,9 @@ export class LeafletMapViewState
     // Applied live by the controller; the view does not rebuild the map.
     const controller = this.attachedMapController as { setMapDesignType?: (design: LeafletMapDesignType) => void } | null;
     controller?.setMapDesignType?.(value);
+    // Tells a view that only redraws on tracked changes (Vue) that the design
+    // changed. Optional call: a js-sdk-core without it (0.5.0) simply has no listener.
+    this.notifyMapDesignTypeChanged?.();
   }
 
   /** このプロバイダは接続時にカメラを動かさない（ビュー側が別経路で初期位置を当てる）。 */
