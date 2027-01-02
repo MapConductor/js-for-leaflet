@@ -1,6 +1,6 @@
 {
   "name": "@mapconductor/js-for-leaflet",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "Framework-independent leaflet provider core for MapConductor (shared by react-for-leaflet and vue-for-leaflet)",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
@@ -34,7 +34,7 @@
     "@mapconductor/js-sdk-core": "^0.5.0"
   },
   "dependencies": {
-    "@mapconductor/js-sdk-core": "^0.5.0",
+    "@mapconductor/js-sdk-core": "^0.5.2",
     "leaflet": "^1.9.4"
   },
   "devDependencies": {
